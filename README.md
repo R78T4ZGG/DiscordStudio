@@ -1,0 +1,2 @@
+# DiscordStudio
+Mod for vencord 
